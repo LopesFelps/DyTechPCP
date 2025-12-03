@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+/* ===========================
+   TEMA (Tailwind CSS v4)
+=========================== */
+@theme {
+  --color-primary: #6B3FA0;
+  --color-primary-dark: #4A2870;
+  --color-primary-light: #9B7BB8;
+
+  --color-secondary: #FFD700;
+  --color-secondary-light: #FFE44D;
+  --color-secondary-dark: #CCB000;
+
+  --font-sans: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+/* ===========================
+   ESTILOS PRINCIPAIS
+=========================== */
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    @apply antialiased;
+  }
+}
+
+/* ===========================
+   COMPONENTES
+=========================== */
+@layer components {
+  .btn-primary {
+    @apply bg-primary hover:bg-primary-dark text-white font-semibold py-2 px-6 rounded-full transition-all duration-300 shadow-md hover:shadow-lg;
+  }
+
+  .btn-secondary {
+    @apply bg-white text-primary border-2 border-primary hover:bg-primary hover:text-white font-semibold py-2 px-6 rounded-full transition-all duration-300;
+  }
+
+  .card {
+    @apply bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden;
+  }
+
+  .section-title {
+    @apply text-3xl md:text-4xl font-bold text-center mb-4;
+  }
+
+  .wave-divider {
+    @apply w-full h-24 relative;
+  }
+
+  .line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
