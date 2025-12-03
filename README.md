@@ -36,3 +36,4 @@ Luiz Fernando Soares de Carvalho	Desenvolvedor Back-End
 Gianluca de Vechi Brostoline	Desenvolvedor Front-End
 Juan Dantas Morales	Desenvolvedor Front-End
 Gabriel Prestes Jardine	Coordenador de Documentação
+Guilherme Severino Ferrante Coordenador de Documentação
